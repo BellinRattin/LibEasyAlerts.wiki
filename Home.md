@@ -31,7 +31,7 @@ LEA:DisplayLEGENDARY("FAKE LEGENDARY")
 ***
 
 ### Achievement
-How to display Achievement alerts
+How to display Achievement alerts. Call the follow function when you want your achievement to pop out.
 ```
 LEA:DisplayAchievement(unlocked, name, points, icon, onClickFunction)
 ```
@@ -53,7 +53,7 @@ LEA:DisplayAchievement("NOT REAL", "this is a fake achievement", 15, LEA.Helper.
 ***
 
 ### Criteria
-How to display Criteria alerts
+How to display Criteria alerts. Call the follow function when you want your criteria to pop out.
 ```
 LEA:DisplayCriteria(unlocked, name, icon)
 ```
