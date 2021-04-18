@@ -29,3 +29,5 @@ LEA:DisplayLEGENDARY("FAKE LEGENDARY")
 
 ```
 
+![](https://github.com/BellinRattin/images/blob/master/fake-achi.png?raw=true)
+![](https://github.com/BellinRattin/images/blob/master/fake-achi-numbers.png?raw=true)
